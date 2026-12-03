@@ -80,7 +80,7 @@ His conclusion: when a body is brought in dead, he does not cause the death but 
 
 ## Facts about the run-up to the death
 
-The FIR's narrative of Ramkumar's arrest (pp. 51–52) records that on the night of 1 July 2016, when a Tenkasi police inspector's team went looking for him, he cut his own throat with a blade; his parents got him to Sengottai hospital and then Tirunelveli Government Hospital, where he was arrested on 2 July 2016 at 14:00. He was in hospital custody at Royapettah until mid-August and was in Puzhal Central Prison-II by 21 August. This is relevant to two things: the family's allegation of imminent bail in the 2026 writ (the magistrate's inquest does not discuss bail status), and whether the prison had documented suicide risk. The inquest records statements from Prison Doctor Naveenkumar, Psychiatric Doctor Jayakumar, Prison Doctor Karthikeyan and Psychological counsellors Ramesh and Vijayakumar (p. 133); what those statements said is not transcribed in the upload.
+The FIR's narrative of Ramkumar's arrest (pp. 51–52) records that on the night of 1 July 2016, when a Tenkasi police inspector's team went looking for him, he cut his own throat with a blade; his parents got him to Sengottai hospital and then Tirunelveli Government Hospital, where he was arrested on 2 July 2016 at 14:00. He was in hospital custody at Royapettah until mid-August and was in Puzhal Central Prison-II by 21 August. The 11 August 2016 videography order (Crl.O.P. 23122/2016) already describes him as confined in Central Prison-II, so he was there on 11 August — which conflicts with the 21 August date in the reporting (CLAIMS F5); one of the two is wrong, and the prison admission register would settle it. This is relevant to two things: the family's allegation of imminent bail in the 2026 writ (the magistrate's inquest does not discuss bail status), and whether the prison had documented suicide risk. The inquest records statements from Prison Doctor Naveenkumar, Psychiatric Doctor Jayakumar, Prison Doctor Karthikeyan and Psychological counsellors Ramesh and Vijayakumar (p. 133); what those statements said is not transcribed in the upload.
 
 ## Procedural timeline
 
@@ -88,7 +88,10 @@ The FIR's narrative of Ramkumar's arrest (pp. 51–52) records that on the night
 |---|---|---|
 | 24 June 2016 | Swathi is killed at Nungambakkam railway station. | Underlying case records; judgments |
 | Night of 1 July 2016 | Ramkumar cuts his throat as police search; hospitalised. | FIR p. 51 |
-| 2 July 2016, 14:00 | Arrest at Tirunelveli hospital; remanded. | FIR pp. 51, 415 |
+| 2 July 2016, 14.00–14.30 | Arrest, on the station's own paperwork. The s. 62 report gives 14.00 (Form 105, Order 702); the arrest memo gives 14.30 (No. 1099749). Produced before the magistrate at **18.15** and remanded to judicial custody until 15 July. | pp. 31, 33; FIR pp. 51, 415 |
+| 13 July 2016 | Ramaraj files the objection: the court had ordered that he be allowed to meet Ramkumar in a separate room each day; the police did not permit it, so the statements they recorded are not honest. | p. 29 |
+| 15 July 2016 | Produced again before the XIV Metropolitan Magistrate; three custodial-safeguard questions put and answered in manuscript. | p. 48; §6.1 of `DOCUMENT-DISTILL.md` |
+| 11 August 2016 | High Court directs that the Superintendent's interview with Ramkumar be videographed. The order describes him as already confined in Central Prison-II Puzhal, which conflicts with the 21 August date in the reporting (CLAIMS F5). | Crl.O.P. 23122/2016, archived under `external/` |
 | 18 September 2016, 16:30–17:45 | Incident; brought dead at Royapettah at 17:45. | FIR p. 112; death report p. 122 |
 | 18 September 2016, 21:05 | Non-natural-death FIR lodged at M3 Puzhal. | FIR p. 112 |
 | 19–22 September 2016 | Magistrate's inquest begins; High Court intervenes; prison witnesses recorded. | pp. 125–127 |
