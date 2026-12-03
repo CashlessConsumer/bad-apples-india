@@ -17,7 +17,7 @@ This file does what the earlier notes did not: it accounts for **every** page ra
 | 26 | blank | — | — | — |
 | 27–28 | Fragment + petition front sheet | Torn/illegible leaf and the opening page of the objector's petition | p. 27 illegible; p. 29 legible | Yes |
 | 29–30 | **Objector's petition, 13.07.2016** | Perumal Ramaraj, 60, of Sivagiri (Tirunelveli), against the Inspector, F-3 Nungambakkam | Printed Tamil, clean | **Yes — fully read** |
-| 31–33 | Magistrate's endorsement | Handwritten order on the 13.07.2016 objection | Handwriting, third-generation copy; not recoverable by OCR | No — flagged, §2.2b; needs a certified copy |
+| 31–33 | **Arrest paperwork** | p. 31 arrest memo (s. 50 CrPC) No. 1099749, arrest 02.07.2016, 14.30; p. 32 CMM copy-application stamp leaf; p. 33 s. 62 CPC arrest report, Form 105, custody 14.00, production 18.15, remand to 15.07.2016 | Printed forms, clean at image level | **Yes — read 3 December 2026, §6.2** |
 | 34 | blank / cover | — | — | — |
 | 35 | Crl.M.P. No. 2049/2016, 13.07.2016 | Production record before the XIV Metropolitan Magistrate | Printed form | Referenced |
 | 36–38 | Fragment | Charge-sheet / production material | Mixed | Partial |
@@ -213,13 +213,37 @@ Reading: the answer opens with **"ஆமாம்"** — yes. It then says food 
 
 **How to verify.** Certified copy of Crl.M.P. No. 2049/2016 dated 15.07.2016, XIV Metropolitan Magistrate, Egmore (Allikulam) — the same copy channel that produced this bundle in September 2019.
 
-### 6.2 Pages 31–33 — the magistrate's endorsement: still unread
+### 6.2 Pages 31–33 — the arrest paperwork, read at image level
 
-Page 30 is the printed front sheet of the objection, repeating the cause title. Pages 31–33 are the court's own order on the petition, in manuscript, badly degraded. Tesseract 5 Tamil at 200% returns strings of single characters; ImageMagick exhausts its cache on a 200% grayscale conversion of these leaves. Nothing in them is quotable.
+Earlier passes labelled this range "the magistrate's endorsement" and gave it up as illegible. That was wrong. At image level the three leaves are printed forms, and two of them are legible in full.
 
-What can be said without reading them: the pages sit in the certified copy where the magistrate's endorsement on a Crl.M.P. would sit, and the objection is dated 13.07.2016 — the same day as the first production record at p. 35. Whether the magistrate allowed, noted or rejected the objection is therefore **not** knowable from this scan.
+**p. 31 — Arrest Memo (*கைது குறிப்பாணை*) No. 1099749.** The s. 50 CrPC form, headed with the two Supreme Court citations the Tamil Nadu form prints on its face, (Crl.) 339/1986 and 592/1987 — *D.K. Basu*. Entries as read from the form:
 
-Route: the Crl.M.P. register of the XIV MM court, Egmore, for July 2016, or the certified copy of the order in the same bundle's source file.
+- Name: P. Ramkumar, 24, S/o Paramasivam (address present, not reproduced here).
+- Case and section: F3 Nungambakkam Cr. No. 629/2016, u/s 302 IPC.
+- Grounds of arrest: the box is filled with the scene description — arrested at the place where the snatching incident occurred — not with the reason to believe he had committed the offence.
+- Date and hour of arrest: **02.07.2016, 14.30 hrs**.
+- Handcuffs (item 8): "—", none. Injuries (item 9): *ஒன்றுமில்லை*, none.
+- Medical examination before production (item 11): **blank**. No examining doctor is named anywhere on the form.
+- Person informed of the arrest (item 12): *மாமா*, the maternal uncle, with a Chennai address and a mobile number.
+- Signature of the arresting officer, name not legible; a receipt line signed by Ramkumar in Tamil, dated 2.7.16.
+
+**p. 32** is not an order. It is a near-blank leaf carrying the Court of the Chief Metropolitan Magistrate, Egmore, copy-application stamp — applications dated 29–30 August 2019 and 7–10 September 2019, application No. 5682/19, signed by an Assistant Superintendent. Provenance only; one of the stamp leaves `SOURCE-MAP.md` already lists.
+
+**p. 33 — Arrest Report under s. 62 CPC**, printed form, Form No. 105, Order No. 702, filled by the Egmore Railway Police:
+
+- Offence and FIR: Cr. No. 629/2016 u/s 302 IPC; date of commission **24.06.2016**.
+- Arrested: P. Ramkumar (24) S/o Paramasivam, of Tirunelveli district (house number and street present, not reproduced).
+- Taken into custody: **02.07.2016 at 14.00 hrs**, by a Sub-Inspector, at a point described as about one kilometre from the station.
+- Brought to the station: 02.07.2016, 14.00 hrs.
+- Disposal: produced before the magistrate on **02.07.2016 at 18.15 hrs**, remanded to judicial custody **till 15.07.2016**.
+- Dated 2.7.16, signed by the Station House Officer, Egmore Railway Police Station; the 2019 copy stamp is on the same leaf.
+
+What these add, in one line each: the arrest is fixed at 2 July 2016, in the afternoon, on the police's own two forms — 14:00 on the s. 62 report, 14:30 on the memo; production is at 18:15, a gap of four and a quarter hours; and the arrest memo records no medical examination at all. The 14:00/14:30 split is a second internal clock mismatch in the file, of the kind already noted at p. 112 (21:05 against 22:05) and p. 415 (four hours).
+
+What is still unread: the magistrate's endorsement on the 13.07.2016 objection. It is not on these leaves. Page 30 is the printed front sheet; if an endorsement exists in this copy it sits elsewhere in the bundle, or was never copied.
+
+Route: the Crl.M.P. register of the XIV MM court, Egmore, for July 2016.
 
 ### 6.3 Pages 18–25 — the landscape witness table: still unread
 
@@ -235,4 +259,4 @@ Route: retake as a 90°-rotated scan of the original certified copy; the archive
 
 ### 6.5 What the second pass does not change
 
-The conclusion of §4 stands. Nothing in pages 31–33, 18–25 or 48 bears on the cause of death; they bear on custody conditions, on access, and on how the murder investigation was assembled. The documents that would settle the death — postmortem certificate, AIIMS memorandum, mortuary register, videograph — are still outside this bundle, and are now listed with their routes in `../data/evidence/2026-11-29-swathi-ramkumar/external/README.md`.
+The conclusion of §4 stands. Nothing in pages 31–33, 18–25 or 48 bears on the cause of death; the arrest forms and the magistrate's questions bear on custody conditions, on access, and on how the murder investigation was assembled. They do add two clock facts the earlier passes did not have: arrest at 14.00–14.30 on 2 July 2016 and production at 18.15, a four-hour gap; and they show the arrest memo's medical-examination box left blank. The documents that would settle the death — postmortem certificate, AIIMS memorandum, mortuary register, videograph — are still outside this bundle, and are now listed with their routes in `../data/evidence/2026-11-29-swathi-ramkumar/external/README.md`.

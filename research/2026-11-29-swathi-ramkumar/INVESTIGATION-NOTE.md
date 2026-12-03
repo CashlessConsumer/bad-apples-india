@@ -175,9 +175,25 @@ Ranked, with routes, in `OPEN-QUESTIONS.md`. In short:
 - Revision 1 omitted the 16:30–21:05 reporting gap, the blank "reasons for delay" field, the one-officer staffing recorded after 12 September, the High Court intervention that delayed the postmortem, the 1 July throat-cutting incident, and the fact that the 2026 order's "unanimous" premise is not reconciled with the AIIMS finding.
 - Revision 1 called it a "five-doctor postmortem". The inquest (p. 128) records three Royapettah doctors conducting it — Selvakumar, Manikandaraj and Vinod — with AIIMS Dr. Gupta present; p. 127 separately records Dr. Balasubramanian as nominated by the High Court. Whether he also signed the opinion is unknown, because the certificate itself is missing.
 
+## Corrections to revision 3 — second pass, 3 December 2026
+
+- **The arrest paperwork in the bundle is legible and was misfiled as "the magistrate's endorsement".** pp. 31–33 are the arrest memo (s. 50 CrPC, No. 1099749) and the station's s. 62 CPC arrest report (Form 105, Order No. 702). They fix arrest on **2 July 2016 at 14.00–14.30** and production before the magistrate at **18.15** — a four-hour gap, with the memo's medical-examination box left blank. The 13.07.2016 objection (p. 29) and the two production records (pp. 35, 48) are the rest of the same sequence.
+- **Ramkumar's answers to the magistrate on 15 July 2016 are partly readable.** He answers the first question in the negative — the police did not question him about the case and nobody harassed him — and says food was given twice, that he did not eat one of the meals, and that the doctor saw him once. This cuts against the family's later account of coercion, and it cuts with the record: it is the closest thing in the file to an independent custody check. Readings are provisional and are set out with the caveat in `DOCUMENT-DISTILL.md` §6.1.
+- **pp. 196–405 are 78 statements under s. 161(3), not seizure registers.** They are indexed in `WITNESS-INDEX.md`. The registers and mahazars are at pp. 155–195 and 170, and the identification-parade list at pp. 99–101.
+- **The 19 September 2016 writ records an Accident Register entry of 18.09.2016 giving the cause of death as electric shock.** This is a third contemporaneous medical record, and it does not sit easily with Dr. Khader's 2021 evidence about what his register did and did not contain. It is now treated as a live conflict in `MEDICAL-CONFLICT.md`, not a settled point.
+- **The postmortem panel was four surgeons plus the AIIMS nominee, not three.** The 19.09.2016 order names Selvakumar, Manikandaraja and Vinod and adds Balasubramanian of Stanley; the 22.09.2016 order adds the AIIMS forensic expert, with ₹50,000 for his attendance and a 27.09.2016 deadline.
+
+## Newly archived official documents
+
+Five Madras High Court orders are now held in full text under `data/evidence/2026-11-29-swathi-ramkumar/external/`, each with its own SHA-256: W.P. 32885/2016 (19.09.2016), W.A. 1181/2016 (22.09.2016), Crl.O.P. 23122/2016 (11.08.2016), Crl.O.P. 22747/2016 (07.10.2016) and W.P. 30372/2019 (25.10.2019). Together they date the State's electrocution position to the day after the death and show the family asking for the postmortem videograph and photographs — and withdrawing the request.
+
 ## Sources used
 
 - Internet Archive item: https://archive.org/details/swathi-ramkumar-combined-final
+- *Paramasivan v. The Home Secretary*, Madras HC, W.P. 32885/2016, 19.09.2016: https://indiankanoon.org/doc/165462678/
+- *Paramasivan v. The Home Secretary*, Madras HC, W.A. 1181/2016, 22.09.2016: https://indiankanoon.org/doc/49405719/
+- *Ramkumar v. The Assistant Commissioner of Police*, Madras HC, Crl.O.P. 23122/2016, 11.08.2016: https://indiankanoon.org/doc/43440217/
+- *Paramasivan v. The Commissioner of Police*, Madras HC, Crl.O.P. 22747/2016, 07.10.2016: https://indiankanoon.org/doc/162208757/
 - *R. Anbalagan v. The Registrar*, Madras HC, 5 February 2024: https://indiankanoon.org/doc/186815017/
 - *Paramasivam v. National Human Rights Commission*, Madras HC, 17 April 2026: https://indiankanoon.org/doc/171509252/
 - The New Indian Express, 1 October 2021: https://www.newindianexpress.com/states/tamil-nadu/2021/oct/01/techie-murder-case-no-proof-of-electrocution-causing-accused-ramkumars-death-2366071.html

@@ -16,7 +16,7 @@ Near-blank stamp pages, which mark document boundaries in the scan, are at:
 |---|---|---|
 | 1–26 | Murder-case witness list (`சாட்சிகளின் பேர்`) and opening statements in Cr. No. 629/2016 | Shows the prosecution's witness architecture. |
 | 27 | Single-page fragment (poorly scanned) | Unidentified; needs image review. |
-| 29–33 | 14th Metropolitan Magistrate, Egmore, Cr. No. 629/2016 — petition of `பெ. இராமராஜ்` (aged 60) of Sivagiri, Tirunelveli, described as `ஆட்சேபணை மனுதாரர்` (objector/petitioner) | **Not yet read.** Potentially a third-party claim or objection in the murder case; may identify family/party structure. |
+| 29–33 | 14th Metropolitan Magistrate, Egmore, Cr. No. 629/2016 — the objector's petition of 13.07.2016 (p. 29) and the arrest paperwork of 02.07.2016 (p. 31 arrest memo No. 1099749; p. 33 s. 62 CPC arrest report, Form 105). p. 32 is a Chief Metropolitan Magistrate copy-application stamp leaf. | Read at image level on 3 December 2026: p. 29 printed and clean; p. 31 and p. 33 printed forms with manuscript entries; p. 30 is the front sheet. See `research/2026-11-29-swathi-ramkumar/DOCUMENT-DISTILL.md` §§2.1, 6.2. |
 | 35 | Criminal M.P. No. 2049/2016 in Cr. No. 629/2016, dated **13 July 2016**, 13th/14th Metropolitan Magistrate | Production/remand record from the first fortnight of custody. |
 | 37 | Witness account of 24 June 2016, 6 a.m., Nungambakkam platform | Eyewitness account of the killing itself. |
 | 39–46 | Continuation of murder-case records (heavily degraded scan) | Underlying murder investigation. |
@@ -39,7 +39,7 @@ Near-blank stamp pages, which mark document boundaries in the scan, are at:
 | 423 | SHRC first deposition of casualty medical officer Dr. Sayed Abdul Khader, 15 April 2021 | Body brought at 5:45 PM; alleged spark "in the back" (முதுகில்) at 4:35 PM; certifies the death as by electric shock; describes Joule injuries on the neck and hands. |
 | 424 | SHRC cross-examination of Dr. Khader, 28 September 2021 | Withdraws the spark detail and the electric-injury finding: no accident-register entry for shock, injuries not indicative of shock, rigor mortis noted, says he "mistakenly" described shock injuries. |
 | 425–430 | Mobile-phone extraction annexure | Underlying murder investigation. |
-| 431–774 | Predominantly telephone/call-detail tables and digital-extract annexures | Low-quality OCR; useful only after manual table verification. |
+| 431–774 | Digital-extract annexures: phone contact list and call logs (from p. 431), WhatsApp chat printout with the accused's friend (p. 700), browser-history and search-term extract (p. 600), a filesystem listing of image thumbnails (p. 470), and dot-matrix subscriber call-detail tables. | Printed but dot-matrix/blurred; OCR fails. Readable at image level page by page. Personal numbers are not reproduced in the research notes. |
 
 ## Important omissions/limits
 
