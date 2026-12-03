@@ -360,7 +360,7 @@
   ],
   "external_documents": {
     "note": "Full-text copies of documents outside the archive.org bundle. Whole-file SHA-256; the judgment files also carry a hash over their own body text.",
-    "count": 17,
+    "count": 18,
     "items": [
       {
         "path": "external/2016-08-11-madras-hc-crlop-23122-2016-ramkumar-v-acp.md",
@@ -450,6 +450,13 @@
         "path": "external/2026-04-24-dt-next-hc-dismissal.md",
         "sha256": "97c7f204feb366ac674e636aebe5dbb5de6803af24036ed4df78fc667b3d91a5",
         "bytes": 5503,
+        "fetched": "2026-12-03",
+        "provenance": "public web source; see external/README.md"
+      },
+      {
+        "path": "external/README.md",
+        "sha256": "ff30c6525b7f7ec442ba782e66869b3a14ffbc5589d7a5103c53c9c012e44104",
+        "bytes": 6838,
         "fetched": "2026-12-03",
         "provenance": "public web source; see external/README.md"
       },
