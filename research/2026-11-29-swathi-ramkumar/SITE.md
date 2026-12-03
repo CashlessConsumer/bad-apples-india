@@ -3,7 +3,7 @@
 Live: https://cashlessconsumer.zo.space/bad-apples/ramkumar
 Hub: https://cashlessconsumer.zo.space/bad-apples (Case files section)
 Platform: zo.space routes, chat style `BadApples` palette (`file Identities/badapples.yaml`, OG `/images/og/badapples.png`).
-All nine routes are public.
+All ten routes are public.
 
 ## Routes
 
@@ -16,7 +16,7 @@ All nine routes are public.
 | `…/claims` | Every claim, and what carries it | All 47 claims, filterable by status and section; client-side fetch of `/data/ramkumar-claims.json` |
 | `…/legal` | Ten years, four forums | NHRC → SHRC → HC 2024 → HC 2026; the "unanimous" problem; what the last order does not mention |
 | `…/people` | Who was in the room | Prisoner, family, staff, co-prisoners, doctors, judges; what we withhold and why |
-| `…/documents` | What the 774 pages are | Page map, the nine missing documents, provenance, OCR/renumbering method |
+| `…/documents` | What the 774 pages are | Page map, the nine missing documents, provenance, OCR/renumbering method || `…/archive` | The document archive | Every original document with a link and a hash: 25 documents inside the bundle, 7 court orders held outside it, 6 press accounts, 11 not held (with the route to each) |
 | `…/questions` | Twelve things the file cannot answer | Ranked questions with the document that would settle each |
 
 Claims data: `file CLAIMS.json` (generated from `file CLAIMS.md`; 22 C1, 21 C2, 4 C3).
