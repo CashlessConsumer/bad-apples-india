@@ -46,6 +46,10 @@ A public, searchable, verifiable archive of police misconduct in India, inspired
 - Tier 3: Single-source video, credible news, sworn affidavit
 - Tier 4: Unverified (not accepted as sole evidence)
 
+## Case dossiers
+
+- **The Second Case — P. Ramkumar (Puzhal, 18 Sep 2016)** — nine-page public dossier at `https://cashlessconsumer.zo.space/bad-apples/ramkumar`, sourced to the 774-page certified bundle on archive.org. Claim ledger, FIR contradictions, the four medical accounts and the legal chain. Route map, citation policy and corrections log: `research/2026-11-29-swathi-ramkumar/SITE.md`; evidence under `data/evidence/2026-11-29-swathi-ramkumar/`.
+
 ## Status
 
 - [x] Constitution drafted (CONSTITUTION.md + constitution.html)
@@ -59,3 +63,11 @@ A public, searchable, verifiable archive of police misconduct in India, inspired
 - [x] Published link shared in reply to the origin tweet (https://x.com/CashlessCnsmr/status/2080592046553755694)
 - [ ] First real incident submission via PR
 - [ ] Onboard community contributors from the tweet thread
+
+## Case dossiers (zo.space)
+
+Long-form case dossiers built from primary documents live on zo.space under `/bad-apples/<slug>` (public). Each is a 9-page set: dossier home, timeline, gaps/contradictions, medical, claim ledger, courts, people, documents, open questions — all cross-linked, with per-route OG metadata (og card `/images/og/badapples.png`).
+
+- **Ramkumar / Puzhal custodial death (18 Sep 2016)** — `https://cashlessconsumer.zo.space/bad-apples/ramkumar`. Sources: `research/2026-11-29-swathi-ramkumar/` (note, timeline, claims, persons, medical conflict, open questions, SERIES, CLAIMS.json) and `data/evidence/2026-11-29-swathi-ramkumar/` (774-page scan, OCR, SOURCE-MAP, external court orders). Site prose is the current, corrected reading; where the site and older notes disagree, the site wins and the note should be updated.
+
+Route source lives in the Space, not this repo. Page numbers cited on the site are printed page numbers; archive.org links use BookReader index `page/n<page-1>`.

@@ -8,3 +8,13 @@ data/evidence/**/dgp-complaint-letter-*.jpg
 # yourvijayamani watch runtime state (not evidence)
 data/evidence/2026-10-29-yourvijayamani-osint/watch-state/
 data/evidence/2026-10-29-yourvijayamani-osint/watch.log
+
+# 240MB evidence video pulled from ocitwo 2026-11-03 — local archive only
+data/evidence/2026-11-03-tscop-police-app/
+
+# Swathi/Ramkumar bundle: 774 page scans (1.2 GB) stay local; the item is on archive.org
+data/evidence/2026-11-29-swathi-ramkumar/pages/
+data/evidence/2026-11-29-swathi-ramkumar/archive/*.jpg
+# per-page Tamil OCR drops (774 files); the consolidated JSON is tracked
+data/evidence/2026-11-29-swathi-ramkumar/ocr/tam/
+data/evidence/2026-11-29-swathi-ramkumar/archive/combined_djvu.xml
