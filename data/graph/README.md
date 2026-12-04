@@ -1,60 +1,67 @@
-# Evidence graph — Ramkumar / Swathi (pilot)
+# Evidence graph — the Ramkumar / Swathi pilot
 
-A typed network of the case: who, what document, which order, which event, and how they touch. Every
-link carries the page it comes from, an evidence tier, and a status (recorded / adjudicated / alleged /
-contradicted / missing / reported). The published view is
+The case as a network: 60 entities and 88 sourced links, each link carrying the page it
+comes from and an evidence tier. Published at
 `https://cashlessconsumer.zo.space/bad-apples/ramkumar/graph`.
+
+This is a **map of what documents say**, not a theory of the case. A link records a
+relationship as written in a document. Where two documents disagree, the pair is joined by
+a `contradicts` link — that link records the disagreement, it does not resolve it.
 
 ## Files
 
 | File | What it is |
-| --- | --- |
-| `ramkumar-nodes.tsv` | Entities: `id`, `kind`, `label`, `role`, `pages`, `note` |
-| `ramkumar-edges.tsv` | Links: `s`, `t`, `rel`, `label`, `date`, `src`, `tier`, `status` |
-| `ramkumar-graph.json` | Built artefact — nodes with computed degree, edges, meta counts |
-| `../../scripts/graph-build.py` | Builder; validates vocabulary, endpoints, tiers, page references, duplicates |
+|---|---|
+| `ramkumar-nodes.tsv` | One row per entity: `id, kind, label, role, pages, note` |
+| `ramkumar-edges.tsv` | One row per link: `s, t, rel, label, date, src, tier, status` |
+| `ramkumar-graph.json` | Built output — the file the page fetches (served as the space asset `/data/ramkumar-graph.json`) |
 
-Rebuild:
+Rebuild after any edit:
 
 ```bash
-python3 scripts/graph-build.py        # writes data/graph/ramkumar-graph.json
+python3 scripts/graph-build.py                 # writes data/graph/ramkumar-graph.json
 ```
 
-Then upload `ramkumar-graph.json` to zo.space as the asset `/data/ramkumar-graph.json`, which is what
-the page fetches. The asset is a copy: an edit to the TSVs that is not rebuilt and re-uploaded does
-not reach the site.
+Then re-upload the JSON as the space asset `/data/ramkumar-graph.json` (it is a copy, not a
+symlink). Node degrees, tier counts and the contradiction count in the page header are all
+computed by the builder — never typed by hand.
 
-## Vocabulary
+## Conventions
 
-Kinds: `person`, `institution`, `document`, `order`, `event`.
+**Kinds.** `person`, `institution`, `document`, `order` (a court order held in full outside
+the bundle), `event`.
 
-Relations are a closed set declared in the builder. They read left to right: `d-arrestmemo →
-records_arrest → p-ramkumar` means the memo records the arrest. `contradicts` is deliberately
-symmetric in meaning — it records a disagreement between two documents (or between a document and a
-witness), not an accusation against a person.
+**Relations.** A small closed vocabulary, validated by the builder: `killed_in`,
+`questioned_by`, `arrested_in`, `detained_at`, `treated_at`, `transferred_to`,
+`produced_at`, `presided`, `records`, `records_arrest`, `records_custody`,
+`records_answers`, `authored`, `employed_by`, `registered_at`, `audited`, `requested`,
+`deposed`, `judge`, `petitioner`, `withdrawn`, `quashes`, `cites`, `relies_on`, `names`,
+`adds`, `modifies`, `received`, `excludes`, `contradicts`. The builder refuses an unknown
+relation rather than inventing one.
 
-Status: `recorded` (a document states it), `adjudicated` (a court or commission found it),
-`alleged` (asserted by a party), `contradicted` (in conflict with another record in the graph),
-`missing` (the document is known to exist but is not held), `reported` (press only).
+**Tiers.** 1 — court judgment or inquiry finding. 2 — FIR, medical report or record inside
+the certified bundle. 3 — single credible source (press, affidavit). 4 — unverified; never
+admitted alone.
 
-## Provenance rules
+**Status.** `recorded`, `alleged`, `adjudicated`, `contradicted`, `missing`.
 
-1. **Every edge needs a source.** `src` is a bundle page (`p.112`), a page range (`pp.31, 33`), or
-   `order` for a judgment held in full under `data/evidence/.../external/`. An edge that cannot name
-   its page does not go in.
-2. **Tier follows the Constitution, not the confidence.** Tier 1 = court or commission finding; Tier 2
-   = FIR, medical record, or a statement in the certified bundle; Tier 3 = single credible source
-   (press, affidavit); Tier 4 = unverified and never admitted alone. A court order's *recitation* of a
-   fact is Tier 1 for what the order says and not automatically Tier 1 for the underlying fact.
-3. **No addresses, no phone numbers, no withheld names.** Nodes carry role and region only. The
-   objector at pp. 29–33 stays unnamed, as on the site. The accused's recorded statement is not
-   reproduced.
-4. **Nothing here assigns cause of death.** The graph maps what the record contains. The medical
-   conflict is represented as contradiction edges, not as a verdict.
+**Pages.** `src` and `pages` use printed bundle page numbers (`p.112`, `pp.31, 33`); the
+site maps them to archive.org BookReader index `page/n<page-1>`. Order nodes cite
+`archived` because the full text lives under `../evidence/2026-11-29-swathi-ramkumar/external/`.
 
-## Pilot scope
+## Publishing rules inherited from the dossier
 
-60 entities and 88 links, covering the custody chain (arrest → production → remand → prison), the
-18 September event, the postmortem panel, the two commissions, and seven Madras High Court orders.
-Not yet mapped: the 78 witness statements as individual nodes, the call-detail annexures (pp. 425–774),
-and the murder-case investigation beyond what bears on the arrest.
+- The objector at pp. 29–33 is a private complainant: the graph carries him as
+  "Objector, Sivagiri" with no name.
+- No phone numbers, no addresses, nothing from the accused's statement.
+- Co-prisoners appear by the names the inquest and the FIR already use publicly.
+- Nothing in a link label asserts that a named person caused the death.
+
+## Known gaps
+
+- The postmortem certificate, the AIIMS memorandum, the SHRC order of 31.10.2022 and the
+  NHRC closure are **missing** nodes: they are in the graph so their absence is visible, but
+  their contents are not held and every link touching them is Tier 3 or "missing".
+- The 2 December 2022 stay is a press-only link (Tier 3); the order itself is not held.
+- The graph covers the custody, medical, procedural and commission chains. It does not yet
+  carry the 78 statement-level witness links in `../../research/2026-11-29-swathi-ramkumar/WITNESS-INDEX.md`.
