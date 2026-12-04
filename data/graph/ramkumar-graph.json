@@ -1,0 +1,1532 @@
+{
+ "meta": {
+  "case": "Ramkumar / Swathi (Central Prison-II Puzhal, 18 September 2016)",
+  "project": "bad-apples-india",
+  "status": "pilot",
+  "built_from": [
+   "data/graph/ramkumar-nodes.tsv",
+   "data/graph/ramkumar-edges.tsv"
+  ],
+  "nodes": 60,
+  "edges": 88,
+  "tier_counts": {
+   "1": 28,
+   "2": 56,
+   "3": 4,
+   "4": 0
+  },
+  "note": "Each edge names the page or order it rests on and its evidence tier. An edge is a documented link, not a finding of wrongdoing; see CONSTITUTION.md Art. III."
+ },
+ "nodes": [
+  {
+   "id": "p-ramkumar",
+   "kind": "person",
+   "label": "P. Ramkumar",
+   "role": "Remand prisoner 00400, Central Prison-II, Puzhal",
+   "src": "pp.48, 112",
+   "note": "24, son of Paramasivan. Questioned in the Swathi murder case; died in custody on 18.9.2016.",
+   "degree": 11
+  },
+  {
+   "id": "p-paramasivan",
+   "kind": "person",
+   "label": "Paramasivan",
+   "role": "Father and complainant",
+   "src": "pp.124, 125",
+   "note": "Petitioner in W.P. 32885/2016, W.P. 14624/2026 and four other proceedings; NHRC complainant.",
+   "degree": 8
+  },
+  {
+   "id": "p-swathi",
+   "kind": "person",
+   "label": "Swathi",
+   "role": "The murdered woman, 24.6.2016",
+   "src": "p.1",
+   "note": "Killed at the Nungambakkam railway station counter; the case Ramkumar was questioned in.",
+   "degree": 1
+  },
+  {
+   "id": "p-objector",
+   "kind": "person",
+   "label": "Objector (name withheld)",
+   "role": "Petitioner in the 13.7.2016 objection",
+   "src": "p.29",
+   "note": "Private complainant from Sivagiri taluk. Named in the scan; the dossier withholds the name (SITE.md).",
+   "degree": 1
+  },
+  {
+   "id": "p-jayaraman",
+   "kind": "person",
+   "label": "Jayaraman",
+   "role": "Jailor, Central Prison-II",
+   "src": "p.112",
+   "note": "Lodged the non-natural-death report at 21:05 on 18.9.2016. Reason-for-delay line left blank.",
+   "degree": 3
+  },
+  {
+   "id": "p-pechimuthu",
+   "kind": "person",
+   "label": "Pechimuthu",
+   "role": "Grade-I warder, Dispensary Block",
+   "src": "pp.113, 131, 133",
+   "note": "The only person who used force. Says he struck the wire with his lathi; Ramkumar fell at once.",
+   "degree": 2
+  },
+  {
+   "id": "p-sasikumar",
+   "kind": "person",
+   "label": "Sasikumar",
+   "role": "Grade-I, Dispensary Block",
+   "src": "p.133",
+   "note": "Restored the current after the event. Corroborated by the electrician Mohan.",
+   "degree": 2
+  },
+  {
+   "id": "p-naveenkumar",
+   "kind": "person",
+   "label": "Dr. Naveenkumar",
+   "role": "Prison medical officer",
+   "src": "p.130",
+   "note": "Gave first aid at the scene. What it consisted of is not recorded.",
+   "degree": 1
+  },
+  {
+   "id": "p-ilangovan",
+   "kind": "person",
+   "label": "Ilangovan",
+   "role": "Co-prisoner, Dispensary Block",
+   "src": "p.131",
+   "note": "Fullest account in the file: board pulled free, wire snapped, wire looped round the right hand and bitten.",
+   "degree": 2
+  },
+  {
+   "id": "p-thulasidas",
+   "kind": "person",
+   "label": "Thulasidas",
+   "role": "Co-prisoner, Dispensary Block",
+   "src": "p.132",
+   "note": "Heard a sound like a firecracker; saw the board held against the left chest; saw the lathi strike.",
+   "degree": 1
+  },
+  {
+   "id": "p-khader",
+   "kind": "person",
+   "label": "Dr. Sayed Abdul Khader",
+   "role": "Casualty medical officer, Government Royapettah Hospital",
+   "src": "pp.122, 423, 424",
+   "note": "Certified electric shock on 18.9.2016, affirmed it on oath on 15.4.2021, withdrew it on oath on 28.9.2021.",
+   "degree": 5
+  },
+  {
+   "id": "p-selvakumar",
+   "kind": "person",
+   "label": "Dr. S. Selvakumar",
+   "role": "Professor of Forensic Medicine; led the postmortem panel",
+   "src": "p.128",
+   "note": "Reported as finding electrocution with Joule injuries that could not be self-inflicted.",
+   "degree": 3
+  },
+  {
+   "id": "p-vinod",
+   "kind": "person",
+   "label": "Dr. K.V. Vinod",
+   "role": "Postmortem panel",
+   "src": "pp.122, 128",
+   "note": "Signed the death report PM 1201/16 of 1.10.2016.",
+   "degree": 2
+  },
+  {
+   "id": "p-gupta",
+   "kind": "person",
+   "label": "Dr. Sudhir Kumar Gupta",
+   "role": "AIIMS New Delhi; court-appointed observer",
+   "src": "pp.128, 129",
+   "note": "His 5.1.2017 memorandum is described in the SHRC order as reporting asphyxia. Not in the scan.",
+   "degree": 2
+  },
+  {
+   "id": "p-andal",
+   "kind": "person",
+   "label": "Dr. Andal Palani (CW5)",
+   "role": "Professor of Pathology, Kilpauk Medical College",
+   "src": "p.423",
+   "note": "Told the SHRC on 18.8.2021 the organs showed no tissue evidence of electric-shock death.",
+   "degree": 2
+  },
+  {
+   "id": "p-gopinathan",
+   "kind": "person",
+   "label": "S. Gopinathan",
+   "role": "XIV Metropolitan Magistrate, Egmore",
+   "src": "o-crlop23122",
+   "note": "Passed the 28.7.2016 order in M.P. 2083/2016 setting seven custody safeguards; set aside on 11.8.2016.",
+   "degree": 1
+  },
+  {
+   "id": "p-tamilselvi",
+   "kind": "person",
+   "label": "S. Tamilselvi",
+   "role": "Judicial Magistrate II, Thiruvallur",
+   "src": "pp.48, 124",
+   "note": "Recorded the 15.7.2016 answers and held the inquest that reported on 30.1.2017.",
+   "degree": 3
+  },
+  {
+   "id": "p-sivagnanam",
+   "kind": "person",
+   "label": "T.S. Sivagnanam J",
+   "role": "Madras High Court",
+   "src": "o-wp32885",
+   "note": "Stopped the postmortem on 19.9.2016 and constituted a videographed panel.",
+   "degree": 1
+  },
+  {
+   "id": "p-prakash",
+   "kind": "person",
+   "label": "P.N. Prakash J",
+   "role": "Madras High Court",
+   "src": "o-crlop23122",
+   "note": "Allowed Ramkumar's own petition and set aside the magistrate's seven directions.",
+   "degree": 1
+  },
+  {
+   "id": "p-kalaiyarasan",
+   "kind": "person",
+   "label": "P. Kalaiyarasan J",
+   "role": "Madras High Court, Division Bench",
+   "src": "o-wa1181",
+   "note": "Appeal order of 22.9.2016 adding an AIIMS doctor to the postmortem panel.",
+   "degree": 1
+  },
+  {
+   "id": "p-sundar",
+   "kind": "person",
+   "label": "S.S. Sundar J",
+   "role": "Madras High Court",
+   "src": "o-wp25470",
+   "note": "Quashed the SHRC summons on 5.2.2024 for want of jurisdiction, expressly without deciding merits.",
+   "degree": 1
+  },
+  {
+   "id": "p-anbalagan",
+   "kind": "person",
+   "label": "R. Anbalagan",
+   "role": "Registrar (Judicial), Madras High Court",
+   "src": "o-wp25470",
+   "note": "Petitioner against the SHRC's 14.9.2020 summons to the High Court.",
+   "degree": 1
+  },
+  {
+   "id": "i-egmore-rly",
+   "kind": "institution",
+   "label": "Egmore Railway Police Station",
+   "role": "Policing the Nungambakkam station",
+   "src": "p.406",
+   "note": "Registered Cr. No. 170/2016 for Swathi's murder.",
+   "degree": 3
+  },
+  {
+   "id": "i-m3",
+   "kind": "institution",
+   "label": "M-3 Puzhal Police Station",
+   "role": "Station that registered the custodial-death case",
+   "src": "p.112",
+   "note": "Cr. No. 1064/2016, registered at 21:05 on 18.9.2016.",
+   "degree": 2
+  },
+  {
+   "id": "i-puzhal",
+   "kind": "institution",
+   "label": "Central Prison-II, Puzhal",
+   "role": "Where Ramkumar died",
+   "src": "p.112",
+   "note": "Dispensary Block. Judicial custody from mid-August 2016.",
+   "degree": 6
+  },
+  {
+   "id": "i-royapettah",
+   "kind": "institution",
+   "label": "Government Royapettah Hospital",
+   "role": "Casualty and mortuary",
+   "src": "p.122",
+   "note": "Where the death was certified and the postmortem conducted.",
+   "degree": 5
+  },
+  {
+   "id": "i-kmc",
+   "kind": "institution",
+   "label": "Kilpauk Medical College",
+   "role": "Forensic Medicine department",
+   "src": "p.35",
+   "note": "Home department of the panel's senior members; the panel met at Royapettah.",
+   "degree": 2
+  },
+  {
+   "id": "i-aiims",
+   "kind": "institution",
+   "label": "AIIMS, New Delhi",
+   "role": "Court-appointed observer institution",
+   "src": "o-wa1181",
+   "note": "Added to the panel by the Division Bench on 22.9.2016.",
+   "degree": 1
+  },
+  {
+   "id": "i-cfsl",
+   "kind": "institution",
+   "label": "CFSL, Hyderabad",
+   "role": "Central forensic laboratory",
+   "src": "p.406",
+   "note": "Addressee of the FSL requisition for blood and hair.",
+   "degree": 1
+  },
+  {
+   "id": "i-nhrc",
+   "kind": "institution",
+   "label": "National Human Rights Commission",
+   "role": "Statutory commission",
+   "src": "o-wp14624",
+   "note": "Complaint received 27.12.2016; closed 4.5.2020.",
+   "degree": 2
+  },
+  {
+   "id": "i-shrc",
+   "kind": "institution",
+   "label": "Tamil Nadu State Human Rights Commission",
+   "role": "Statutory commission",
+   "src": "o-wp25470",
+   "note": "Cases 6977, 7666 and 7839 of 2016; common order 31.10.2022; summons quashed 5.2.2024.",
+   "degree": 2
+  },
+  {
+   "id": "i-cmm",
+   "kind": "institution",
+   "label": "Chief Metropolitan Magistrate, Egmore",
+   "role": "Remand and magistrate court",
+   "src": "p.32",
+   "note": "Where the 13.7.2016 objection and the production records belong.",
+   "degree": 1
+  },
+  {
+   "id": "i-mhc",
+   "kind": "institution",
+   "label": "Madras High Court",
+   "role": "Constitutional court",
+   "src": "o-wp32885",
+   "note": "Six orders on this file between 11.8.2016 and 17.4.2026.",
+   "degree": 1
+  },
+  {
+   "id": "d-murderfir",
+   "kind": "document",
+   "label": "Cr. No. 170/2016 (murder case)",
+   "role": "FIR, Egmore Railway Police Station",
+   "src": "p.406",
+   "note": "The Swathi murder investigation; Ramkumar questioned as a suspect, never chargesheeted.",
+   "degree": 2
+  },
+  {
+   "id": "d-fir1064",
+   "kind": "document",
+   "label": "Cr. No. 1064/2016",
+   "role": "Non-natural-death report, M-3 Puzhal PS",
+   "src": "p.112",
+   "note": "Filed 21:05 on 18.9.2016, four and a half hours after the incident; delay reason blank.",
+   "degree": 3
+  },
+  {
+   "id": "d-arrestmemo",
+   "kind": "document",
+   "label": "Arrest memo No. 1099749",
+   "role": "s.50 CrPC memo",
+   "src": "p.31",
+   "note": "Records arrest on 2.7.2016 at 14.30.",
+   "degree": 2
+  },
+  {
+   "id": "d-s62",
+   "kind": "document",
+   "label": "s.62 arrest report, Form 105",
+   "role": "Arrest report",
+   "src": "p.33",
+   "note": "Records custody from 14.00 and production before the magistrate at 18.15.",
+   "degree": 3
+  },
+  {
+   "id": "d-statement2jul",
+   "kind": "document",
+   "label": "Ramkumar's s.161 statement",
+   "role": "Police statement, 2.7.2016",
+   "src": "pp.415-419",
+   "note": "The only account in his own words before the magistrate's questions.",
+   "degree": 1
+  },
+  {
+   "id": "d-objection",
+   "kind": "document",
+   "label": "Objection petition, 13.7.2016",
+   "role": "Private complaint in Cr. No. 629/2016",
+   "src": "p.29",
+   "note": "Alleges detention without production; the file's first outside challenge.",
+   "degree": 3
+  },
+  {
+   "id": "d-crlmp2049",
+   "kind": "document",
+   "label": "Crl.M.P. 2049/2016",
+   "role": "Production record, 15.7.2016",
+   "src": "p.48",
+   "note": "Three custodial-safeguard questions; answers written in Ramkumar's own hand; medical column blank.",
+   "degree": 5
+  },
+  {
+   "id": "d-accident-register",
+   "kind": "document",
+   "label": "Accident Register, 18.9.2016",
+   "role": "Hospital casualty register",
+   "src": "p.122",
+   "note": "As recorded by Sivagnanam J: electric shock. The register itself is not in the scan.",
+   "degree": 3
+  },
+  {
+   "id": "d-deathreport",
+   "kind": "document",
+   "label": "Death report PM 1201/16",
+   "role": "Postmortem death report, 1.10.2016",
+   "src": "p.122",
+   "note": "Signed by Dr. K.V. Vinod.",
+   "degree": 1
+  },
+  {
+   "id": "d-inquest",
+   "kind": "document",
+   "label": "Inquest report, 30.1.2017",
+   "role": "Inquest by the JM-II, Thiruvallur",
+   "src": "p.124",
+   "note": "Reports death by electric shock; the family was not examined; co-prisoner accounts quoted in the gist.",
+   "degree": 4
+  },
+  {
+   "id": "d-fsl",
+   "kind": "document",
+   "label": "FSL requisition",
+   "role": "Blood and hair to CFSL Hyderabad",
+   "src": "p.406",
+   "note": "Sent to test for electric-shock markers - the evidence the histopathologists later said did not exist.",
+   "degree": 3
+  },
+  {
+   "id": "d-pmcert",
+   "kind": "document",
+   "label": "Postmortem certificate, 1.10.2016",
+   "role": "MISSING FROM THE ARCHIVE",
+   "src": "pp.122, 128",
+   "note": "The panel's own report, including any dissent. Not in the 774-page scan.",
+   "degree": 5
+  },
+  {
+   "id": "d-gupta-memo",
+   "kind": "document",
+   "label": "AIIMS memorandum, 5.1.2017",
+   "role": "MISSING FROM THE ARCHIVE",
+   "src": "pp.128, 129",
+   "note": "Received by the magistrate; characterised as finding asphyxia. The alleged dissent.",
+   "degree": 3
+  },
+  {
+   "id": "d-shrc-order",
+   "kind": "document",
+   "label": "SHRC common order, 31.10.2022",
+   "role": "MISSING FROM THE ARCHIVE",
+   "src": "o-wp25470",
+   "note": "Decided cases 6977, 7666 and 7839 of 2016. Text not held; quoted only at second hand.",
+   "degree": 7
+  },
+  {
+   "id": "d-nhrc-closure",
+   "kind": "document",
+   "label": "NHRC closure, 4.5.2020",
+   "role": "MISSING FROM THE ARCHIVE",
+   "src": "o-wp14624",
+   "note": "Closed the complaint of 27.12.2016. Reasons not held.",
+   "degree": 2
+  },
+  {
+   "id": "o-crlop23122",
+   "kind": "order",
+   "label": "Crl.O.P. 23122/2016, 11.8.2016",
+   "role": "P.N. Prakash J",
+   "src": "archived",
+   "note": "Sets aside the magistrate's seven custody directions; records Ramkumar already in Puzhal.",
+   "degree": 5
+  },
+  {
+   "id": "o-wp32885",
+   "kind": "order",
+   "label": "W.P. 32885/2016, 19.9.2016",
+   "role": "T.S. Sivagnanam J",
+   "src": "archived",
+   "note": "Stops the postmortem, orders videography, constitutes the panel, records the Accident Register entry.",
+   "degree": 6
+  },
+  {
+   "id": "o-wa1181",
+   "kind": "order",
+   "label": "W.A. 1181/2016, 22.9.2016",
+   "role": "Division Bench",
+   "src": "archived",
+   "note": "Appeal against the 19.9.2016 order; adds an AIIMS doctor to the panel.",
+   "degree": 3
+  },
+  {
+   "id": "o-crlop22747",
+   "kind": "order",
+   "label": "Crl.O.P. 22747/2016, 7.10.2016",
+   "role": "Madras High Court",
+   "src": "archived",
+   "note": "The father seeks the postmortem report, videograph and photographs; withdraws.",
+   "degree": 3
+  },
+  {
+   "id": "o-wp30372",
+   "kind": "order",
+   "label": "W.P. 30372/2019, 25.10.2019",
+   "role": "T. Raja J",
+   "src": "archived",
+   "note": "Challenge to the CBFC certificate for a film on the case; dismissed.",
+   "degree": 2
+  },
+  {
+   "id": "o-wp25470",
+   "kind": "order",
+   "label": "W.P. 25470/2021, 5.2.2024",
+   "role": "S.S. Sundar J",
+   "src": "archived",
+   "note": "Quashes the SHRC summons on jurisdiction; records the three case numbers and the NHRC closure.",
+   "degree": 4
+  },
+  {
+   "id": "o-wp14624",
+   "kind": "order",
+   "label": "W.P. 14624/2026, 17.4.2026",
+   "role": "Division Bench",
+   "src": "archived",
+   "note": "Dismisses the father's challenge to the NHRC closure, relying on a unanimous postmortem opinion.",
+   "degree": 3
+  },
+  {
+   "id": "e-killing",
+   "kind": "event",
+   "label": "Killing of Swathi, 24.6.2016",
+   "role": "Nungambakkam railway station",
+   "src": "p.1",
+   "note": "The crime that put Ramkumar under police questioning six weeks before his death.",
+   "degree": 2
+  },
+  {
+   "id": "e-arrest",
+   "kind": "event",
+   "label": "Arrest, 2.7.2016",
+   "role": "Tirunelveli",
+   "src": "p.33",
+   "note": "After a suicide attempt in Tenkasi the previous night; hospital treatment; arrest at 14:00.",
+   "degree": 1
+  },
+  {
+   "id": "e-production",
+   "kind": "event",
+   "label": "Production before the magistrate, 15.7.2016",
+   "role": "JM-II, Thiruvallur",
+   "src": "p.48",
+   "note": "The custodial-safeguard moment: three questions, answers in his hand, medical column empty.",
+   "degree": 3
+  },
+  {
+   "id": "e-18sep",
+   "kind": "event",
+   "label": "The switchboard event and death, 18.9.2016",
+   "role": "Dispensary Block, Central Prison-II",
+   "src": "p.112",
+   "note": "Roughly 16:30 to 17:45. Death certified at Royapettah; report filed at 21:05.",
+   "degree": 10
+  },
+  {
+   "id": "e-pm",
+   "kind": "event",
+   "label": "Postmortem, 1.10.2016",
+   "role": "Government Royapettah Hospital",
+   "src": "p.122",
+   "note": "Conducted thirteen days after death, on a court-ordered panel, videographed.",
+   "degree": 6
+  }
+ ],
+ "edges": [
+  {
+   "id": "e001",
+   "s": "p-swathi",
+   "t": "e-killing",
+   "rel": "killed_in",
+   "label": "Killed at the Nungambakkam counter",
+   "date": "2016-06-24",
+   "src": "p.1",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e002",
+   "s": "d-murderfir",
+   "t": "i-egmore-rly",
+   "rel": "registered_at",
+   "label": "Cr. No. 170/2016 under the railway police",
+   "date": "2016-06-24",
+   "src": "p.406",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e003",
+   "s": "i-egmore-rly",
+   "t": "e-killing",
+   "rel": "investigated",
+   "label": "The murder investigation Ramkumar was questioned in",
+   "date": "2016-06-24",
+   "src": "p.406",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e004",
+   "s": "p-ramkumar",
+   "t": "i-egmore-rly",
+   "rel": "questioned_by",
+   "label": "Questioned as a suspect; never chargesheeted",
+   "date": "2016-07",
+   "src": "p.124",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e005",
+   "s": "p-ramkumar",
+   "t": "e-arrest",
+   "rel": "arrested_in",
+   "label": "Cut his throat as a Tenkasi team closed in; arrested at the hospital",
+   "date": "2016-07-02",
+   "src": "p.124",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e006",
+   "s": "d-arrestmemo",
+   "t": "p-ramkumar",
+   "rel": "records_arrest",
+   "label": "Memo No. 1099749: arrest at 14.30",
+   "date": "2016-07-02",
+   "src": "p.31",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e007",
+   "s": "d-s62",
+   "t": "p-ramkumar",
+   "rel": "records_custody",
+   "label": "Form 105: custody from 14.00; production at 18.15",
+   "date": "2016-07-02",
+   "src": "p.33",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e008",
+   "s": "d-arrestmemo",
+   "t": "d-s62",
+   "rel": "contradicts",
+   "label": "Arrest 14.30 in the memo, custody from 14.00 in the report",
+   "date": "2016-07-02",
+   "src": "pp.31, 33",
+   "tier": 2,
+   "status": "contradicted"
+  },
+  {
+   "id": "e009",
+   "s": "p-ramkumar",
+   "t": "d-statement2jul",
+   "rel": "authored",
+   "label": "s.161 statement recorded the day of arrest",
+   "date": "2016-07-02",
+   "src": "pp.415-419",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e010",
+   "s": "p-ramkumar",
+   "t": "i-royapettah",
+   "rel": "treated_at",
+   "label": "Hospital custody from arrest until mid-August",
+   "date": "2016-07",
+   "src": "p.122",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e011",
+   "s": "i-royapettah",
+   "t": "i-puzhal",
+   "rel": "transferred_to",
+   "label": "Moved into prison custody by mid-August",
+   "date": "2016-08",
+   "src": "p.112",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e012",
+   "s": "o-crlop23122",
+   "t": "i-puzhal",
+   "rel": "records_custody",
+   "label": "Order records him confined at Central Prison-II",
+   "date": "2016-08-11",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e013",
+   "s": "p-ramkumar",
+   "t": "i-puzhal",
+   "rel": "detained_at",
+   "label": "Remand prisoner 00400, Dispensary Block",
+   "date": "2016-08",
+   "src": "p.112",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e014",
+   "s": "p-ramkumar",
+   "t": "e-production",
+   "rel": "produced_at",
+   "label": "Produced before the Judicial Magistrate II, Thiruvallur",
+   "date": "2016-07-15",
+   "src": "p.48",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e015",
+   "s": "p-tamilselvi",
+   "t": "e-production",
+   "rel": "presided",
+   "label": "The magistrate who took the three answers",
+   "date": "2016-07-15",
+   "src": "p.48",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e016",
+   "s": "d-crlmp2049",
+   "t": "e-production",
+   "rel": "records",
+   "label": "Three custodial-safeguard questions, answers in his own hand",
+   "date": "2016-07-15",
+   "src": "p.48",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e017",
+   "s": "d-crlmp2049",
+   "t": "p-ramkumar",
+   "rel": "records_answers",
+   "label": "Food, medical treatment, and who had met him",
+   "date": "2016-07-15",
+   "src": "p.48",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e018",
+   "s": "p-objector",
+   "t": "d-objection",
+   "rel": "authored",
+   "label": "Private complaint in Cr. No. 629/2016",
+   "date": "2016-07-13",
+   "src": "p.29",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e019",
+   "s": "d-objection",
+   "t": "i-cmm",
+   "rel": "registered_at",
+   "label": "Filed before the Chief Metropolitan Magistrate, Egmore",
+   "date": "2016-07-13",
+   "src": "p.29",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e020",
+   "s": "d-objection",
+   "t": "d-crlmp2049",
+   "rel": "contradicts",
+   "label": "Asserts detention without production; the 15.7 production record exists",
+   "date": "2016-07-13",
+   "src": "pp.29, 48",
+   "tier": 2,
+   "status": "contradicted"
+  },
+  {
+   "id": "e021",
+   "s": "d-crlmp2049",
+   "t": "d-s62",
+   "rel": "omits",
+   "label": "No medical-examination entry made before production",
+   "date": "2016-07-15",
+   "src": "pp.33, 48",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e022",
+   "s": "p-gopinathan",
+   "t": "o-crlop23122",
+   "rel": "orders",
+   "label": "His 28.7.2016 seven custody directions set aside on 11.8.2016",
+   "date": "2016-07-28",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e023",
+   "s": "p-ramkumar",
+   "t": "o-crlop23122",
+   "rel": "petitioner",
+   "label": "His own petition against the magistrate's directions",
+   "date": "2016-07-28",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e024",
+   "s": "p-prakash",
+   "t": "o-crlop23122",
+   "rel": "judge",
+   "label": "Allowed the petition; set aside directions 1 to 7",
+   "date": "2016-08-11",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e025",
+   "s": "o-crlop23122",
+   "t": "d-crlmp2049",
+   "rel": "concerns",
+   "label": "The custody-safeguard sequence of 2.7 to 15.7.2016",
+   "date": "2016-08-11",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e026",
+   "s": "p-paramasivan",
+   "t": "o-wp32885",
+   "rel": "petitioner",
+   "label": "Moved to stop the State's autopsy",
+   "date": "2016-09-19",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e027",
+   "s": "p-sivagnanam",
+   "t": "o-wp32885",
+   "rel": "judge",
+   "label": "Single judge; stopped the postmortem and ordered a panel",
+   "date": "2016-09-19",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e028",
+   "s": "o-wp32885",
+   "t": "e-pm",
+   "rel": "orders",
+   "label": "Postmortem to be videographed and conducted by a named panel",
+   "date": "2016-09-19",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e029",
+   "s": "o-wp32885",
+   "t": "d-accident-register",
+   "rel": "relies_on",
+   "label": "Records that the 18.9.2016 Accident Register says electric shock",
+   "date": "2016-09-19",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e030",
+   "s": "d-accident-register",
+   "t": "i-royapettah",
+   "rel": "registered_at",
+   "label": "Casualty entry on the day of death",
+   "date": "2016-09-18",
+   "src": "p.122",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e031",
+   "s": "o-wp32885",
+   "t": "p-selvakumar",
+   "rel": "names",
+   "label": "Names the senior member of the panel",
+   "date": "2016-09-19",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e032",
+   "s": "p-selvakumar",
+   "t": "i-kmc",
+   "rel": "employed_by",
+   "label": "Professor of Forensic Medicine",
+   "date": "2016-09-19",
+   "src": "order",
+   "tier": 1,
+   "status": "recorded"
+  },
+  {
+   "id": "e033",
+   "s": "p-kalaiyarasan",
+   "t": "o-wa1181",
+   "rel": "judge",
+   "label": "Division Bench appeal order",
+   "date": "2016-09-22",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e034",
+   "s": "o-wa1181",
+   "t": "o-wp32885",
+   "rel": "modifies",
+   "label": "Appeal against the 19.9.2016 order",
+   "date": "2016-09-22",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e035",
+   "s": "o-wa1181",
+   "t": "i-aiims",
+   "rel": "adds_party",
+   "label": "Adds one AIIMS doctor to the four Government surgeons",
+   "date": "2016-09-22",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e036",
+   "s": "p-gupta",
+   "t": "e-pm",
+   "rel": "observed",
+   "label": "Court-appointed observer at the postmortem",
+   "date": "2016-10-01",
+   "src": "p.128",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e037",
+   "s": "p-selvakumar",
+   "t": "e-pm",
+   "rel": "conducted",
+   "label": "Led the postmortem panel",
+   "date": "2016-10-01",
+   "src": "p.128",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e038",
+   "s": "p-vinod",
+   "t": "e-pm",
+   "rel": "conducted",
+   "label": "Signed the death report",
+   "date": "2016-10-01",
+   "src": "p.122",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e039",
+   "s": "d-deathreport",
+   "t": "p-vinod",
+   "rel": "authored",
+   "label": "Death report PM 1201/16",
+   "date": "2016-10-01",
+   "src": "p.122",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e040",
+   "s": "e-pm",
+   "t": "i-royapettah",
+   "rel": "held_at",
+   "label": "Conducted at the Government Royapettah Hospital",
+   "date": "2016-10-01",
+   "src": "p.122",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e041",
+   "s": "d-pmcert",
+   "t": "e-pm",
+   "rel": "records",
+   "label": "The panel's certificate of 1.10.2016",
+   "date": "2016-10-01",
+   "src": "p.122",
+   "tier": 2,
+   "status": "missing"
+  },
+  {
+   "id": "e042",
+   "s": "d-gupta-memo",
+   "t": "p-gupta",
+   "rel": "authored",
+   "label": "Memorandum of the AIIMS observer",
+   "date": "2017-01-05",
+   "src": "p.129",
+   "tier": 2,
+   "status": "missing"
+  },
+  {
+   "id": "e043",
+   "s": "p-tamilselvi",
+   "t": "d-gupta-memo",
+   "rel": "received",
+   "label": "Received by the magistrate",
+   "date": "2017-01-05",
+   "src": "p.129",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e044",
+   "s": "d-gupta-memo",
+   "t": "d-pmcert",
+   "rel": "contradicts",
+   "label": "Described as finding asphyxia against the panel's electrocution",
+   "date": "2017-01-05",
+   "src": "p.129",
+   "tier": 3,
+   "status": "alleged"
+  },
+  {
+   "id": "e045",
+   "s": "p-paramasivan",
+   "t": "o-crlop22747",
+   "rel": "petitioner",
+   "label": "Sought the postmortem report, videograph and photographs",
+   "date": "2016-10-07",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e046",
+   "s": "o-crlop22747",
+   "t": "p-paramasivan",
+   "rel": "withdrawn",
+   "label": "Petition withdrawn without reasons on the record",
+   "date": "2016-10-07",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e047",
+   "s": "o-crlop22747",
+   "t": "d-pmcert",
+   "rel": "sought",
+   "label": "The documents asked for and not produced",
+   "date": "2016-10-07",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e048",
+   "s": "p-khader",
+   "t": "e-18sep",
+   "rel": "certified",
+   "label": "Certified death by electric shock",
+   "date": "2016-09-18",
+   "src": "p.122",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e049",
+   "s": "p-khader",
+   "t": "i-royapettah",
+   "rel": "employed_by",
+   "label": "Casualty medical officer",
+   "date": "2016-09-18",
+   "src": "p.122",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e050",
+   "s": "p-khader",
+   "t": "d-accident-register",
+   "rel": "authored",
+   "label": "The casualty entry for 18.9.2016",
+   "date": "2016-09-18",
+   "src": "p.122",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e051",
+   "s": "p-khader",
+   "t": "d-shrc-order",
+   "rel": "deposed_before",
+   "label": "Affirmed electrocution on oath, then withdrew it six months later",
+   "date": "2021-04-15",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e052",
+   "s": "d-shrc-order",
+   "t": "p-khader",
+   "rel": "contradicts",
+   "label": "A sworn withdrawal against an uncorrected certificate",
+   "date": "2021-09-28",
+   "src": "order",
+   "tier": 1,
+   "status": "recorded"
+  },
+  {
+   "id": "e053",
+   "s": "p-andal",
+   "t": "d-shrc-order",
+   "rel": "deposed_before",
+   "label": "Organs examined on 7.10.2016 showed no electric-shock tissue evidence",
+   "date": "2021-08-18",
+   "src": "p.423",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e054",
+   "s": "p-andal",
+   "t": "i-kmc",
+   "rel": "employed_by",
+   "label": "Professor of Pathology",
+   "date": "2021-08-18",
+   "src": "p.423",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e055",
+   "s": "d-shrc-order",
+   "t": "d-pmcert",
+   "rel": "contradicts",
+   "label": "Unanimous electrocution relied on in 2026 against the histopathologists' evidence",
+   "date": "2021-08-18",
+   "src": "order",
+   "tier": 3,
+   "status": "recorded"
+  },
+  {
+   "id": "e056",
+   "s": "p-jayaraman",
+   "t": "d-fir1064",
+   "rel": "authored",
+   "label": "Lodged the non-natural-death report at 21:05",
+   "date": "2016-09-18",
+   "src": "p.112",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e057",
+   "s": "p-jayaraman",
+   "t": "i-puzhal",
+   "rel": "employed_by",
+   "label": "Jailor, Central Prison-II",
+   "date": "2016-09-18",
+   "src": "p.112",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e058",
+   "s": "p-jayaraman",
+   "t": "e-18sep",
+   "rel": "delayed_report",
+   "label": "Four and a half hours after the incident; delay reason left blank",
+   "date": "2016-09-18",
+   "src": "p.112",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e059",
+   "s": "d-fir1064",
+   "t": "i-m3",
+   "rel": "registered_at",
+   "label": "Cr. No. 1064/2016, M-3 Puzhal Police Station",
+   "date": "2016-09-18",
+   "src": "p.112",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e060",
+   "s": "d-fir1064",
+   "t": "e-18sep",
+   "rel": "concerns",
+   "label": "The case that starts from the prison's own report",
+   "date": "2016-09-18",
+   "src": "p.112",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e061",
+   "s": "p-ramkumar",
+   "t": "e-18sep",
+   "rel": "died_in",
+   "label": "Fell unconscious after the switchboard was pulled free",
+   "date": "2016-09-18",
+   "src": "p.131",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e062",
+   "s": "p-pechimuthu",
+   "t": "e-18sep",
+   "rel": "used_force",
+   "label": "Struck the wire with his lathi; Ramkumar fell at once",
+   "date": "2016-09-18",
+   "src": "p.113",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e063",
+   "s": "p-pechimuthu",
+   "t": "i-puzhal",
+   "rel": "employed_by",
+   "label": "Grade-I warder, Dispensary Block",
+   "date": "2016-09-18",
+   "src": "p.113",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e064",
+   "s": "p-ilangovan",
+   "t": "e-18sep",
+   "rel": "witnessed",
+   "label": "Board pulled free, wire snapped, wire bitten, lathi strike",
+   "date": "2016-09-18",
+   "src": "p.131",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e065",
+   "s": "p-thulasidas",
+   "t": "e-18sep",
+   "rel": "witnessed",
+   "label": "Sound like a firecracker; board held against the left chest",
+   "date": "2016-09-18",
+   "src": "p.132",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e066",
+   "s": "p-naveenkumar",
+   "t": "e-18sep",
+   "rel": "attended",
+   "label": "First aid at the scene, contents unrecorded",
+   "date": "2016-09-18",
+   "src": "p.130",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e067",
+   "s": "p-sasikumar",
+   "t": "e-18sep",
+   "rel": "attended",
+   "label": "Restored the current after the event",
+   "date": "2016-09-18",
+   "src": "p.133",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e068",
+   "s": "p-sasikumar",
+   "t": "i-puzhal",
+   "rel": "employed_by",
+   "label": "Grade-I, Dispensary Block",
+   "date": "2016-09-18",
+   "src": "p.133",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e069",
+   "s": "d-fsl",
+   "t": "i-cfsl",
+   "rel": "addressed_to",
+   "label": "Blood and hair sent for electric-shock markers",
+   "date": "2016-09",
+   "src": "p.406",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e070",
+   "s": "i-m3",
+   "t": "d-fsl",
+   "rel": "requested_by",
+   "label": "Requisition issued from the custodial-death case",
+   "date": "2016-09",
+   "src": "p.406",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e071",
+   "s": "d-fsl",
+   "t": "d-shrc-order",
+   "rel": "contradicts",
+   "label": "Sent to test the markers the histopathologists later said were absent",
+   "date": "2021-08-18",
+   "src": "pp.406, 423",
+   "tier": 3,
+   "status": "alleged"
+  },
+  {
+   "id": "e072",
+   "s": "p-tamilselvi",
+   "t": "d-inquest",
+   "rel": "authored",
+   "label": "Inquest report",
+   "date": "2017-01-30",
+   "src": "p.124",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e073",
+   "s": "d-inquest",
+   "t": "e-18sep",
+   "rel": "reconstructs",
+   "label": "Reports death by electric shock",
+   "date": "2017-01-30",
+   "src": "p.124",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e074",
+   "s": "d-inquest",
+   "t": "p-ilangovan",
+   "rel": "quotes",
+   "label": "Co-prisoner accounts quoted in the gist",
+   "date": "2017-01-30",
+   "src": "p.131",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e075",
+   "s": "d-inquest",
+   "t": "p-paramasivan",
+   "rel": "excludes",
+   "label": "The family was not examined at the inquest",
+   "date": "2017-01-30",
+   "src": "p.124",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e076",
+   "s": "p-paramasivan",
+   "t": "i-nhrc",
+   "rel": "complained_to",
+   "label": "Diary No. 210545/CR/2016, received 27.12.2016",
+   "date": "2016-12-21",
+   "src": "order",
+   "tier": 2,
+   "status": "recorded"
+  },
+  {
+   "id": "e077",
+   "s": "i-nhrc",
+   "t": "d-nhrc-closure",
+   "rel": "issued",
+   "label": "Closed the complaint",
+   "date": "2020-05-04",
+   "src": "order",
+   "tier": 2,
+   "status": "missing"
+  },
+  {
+   "id": "e078",
+   "s": "p-paramasivan",
+   "t": "o-wp14624",
+   "rel": "petitioner",
+   "label": "Challenged the NHRC closure",
+   "date": "2026-04-17",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e079",
+   "s": "o-wp14624",
+   "t": "d-nhrc-closure",
+   "rel": "reviews",
+   "label": "Dismissed; relies on a unanimous postmortem opinion",
+   "date": "2026-04-17",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e080",
+   "s": "o-wp14624",
+   "t": "d-pmcert",
+   "rel": "relies_on",
+   "label": "A unanimity asserted without the certificate being produced",
+   "date": "2026-04-17",
+   "src": "order",
+   "tier": 3,
+   "status": "alleged"
+  },
+  {
+   "id": "e081",
+   "s": "i-shrc",
+   "t": "d-shrc-order",
+   "rel": "issued",
+   "label": "Common order in cases 6977, 7666 and 7839 of 2016",
+   "date": "2022-10-31",
+   "src": "order",
+   "tier": 2,
+   "status": "missing"
+  },
+  {
+   "id": "e082",
+   "s": "p-anbalagan",
+   "t": "o-wp25470",
+   "rel": "petitioner",
+   "label": "Registrar (Judicial) against the Commission's summons",
+   "date": "2021-11",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e083",
+   "s": "p-sundar",
+   "t": "o-wp25470",
+   "rel": "judge",
+   "label": "Quashed the summons on jurisdiction, merits undecided",
+   "date": "2024-02-05",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e084",
+   "s": "o-wp25470",
+   "t": "d-shrc-order",
+   "rel": "cites",
+   "label": "Records the three case numbers and the NHRC closure",
+   "date": "2024-02-05",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e085",
+   "s": "o-wp25470",
+   "t": "i-shrc",
+   "rel": "quashes",
+   "label": "The summons of 14.9.2020",
+   "date": "2024-02-05",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e086",
+   "s": "p-paramasivan",
+   "t": "o-wp30372",
+   "rel": "petitioner",
+   "label": "Against the CBFC certificate for a film on the case",
+   "date": "2019-10-25",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e087",
+   "s": "o-wp30372",
+   "t": "d-murderfir",
+   "rel": "cites",
+   "label": "Recites Cr. No. 170/2016 and the arrest of 2.7.2016",
+   "date": "2019-10-25",
+   "src": "order",
+   "tier": 1,
+   "status": "adjudicated"
+  },
+  {
+   "id": "e088",
+   "s": "p-paramasivan",
+   "t": "i-mhc",
+   "rel": "approached",
+   "label": "Six proceedings between 2016 and 2026",
+   "date": "2026-04-17",
+   "src": "orders",
+   "tier": 1,
+   "status": "recorded"
+  }
+ ]
+}

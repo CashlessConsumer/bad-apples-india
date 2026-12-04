@@ -3,7 +3,7 @@
 Live: https://cashlessconsumer.zo.space/bad-apples/ramkumar
 Hub: https://cashlessconsumer.zo.space/bad-apples (Case files section)
 Platform: zo.space routes, chat style `BadApples` palette (`file Identities/badapples.yaml`, OG `/images/og/badapples.png`).
-All ten routes are public.
+All eleven routes are public.
 
 ## Routes
 
@@ -16,7 +16,9 @@ All ten routes are public.
 | `…/claims` | Every claim, and what carries it | All 47 claims, filterable by status and section; client-side fetch of `/data/ramkumar-claims.json` |
 | `…/legal` | Ten years, four forums | NHRC → SHRC → HC 2024 → HC 2026; the "unanimous" problem; what the last order does not mention |
 | `…/people` | Who was in the room | Prisoner, family, staff, co-prisoners, doctors, judges; what we withhold and why |
-| `…/documents` | What the 774 pages are | Page map, the nine missing documents, provenance, OCR/renumbering method || `…/archive` | The document archive | Every original document with a link and a hash: 25 documents inside the bundle, 7 court orders held outside it, 6 press accounts, 11 not held (with the route to each) |
+| `…/documents` | What the 774 pages are | Page map, the nine missing documents, provenance, OCR/renumbering method |
+| `…/archive` | The document archive | Every original document with a link and a hash: 25 documents inside the bundle, 7 court orders held outside it, 6 press accounts, 11 not held (with the route to each) |
+| `…/graph` | The case as a network | Pilot evidence graph: 60 entities, 88 sourced links, each with its page and tier; filters by tier/kind/relation, a contradictions-only view, and the same record as a table. Data: `data/graph/*.tsv` → `scripts/graph-build.py` → asset `/data/ramkumar-graph.json` |
 | `…/questions` | Twelve things the file cannot answer | Ranked questions with the document that would settle each |
 
 Claims data: `file CLAIMS.json` (generated from `file CLAIMS.md`; 22 C1, 21 C2, 4 C3).

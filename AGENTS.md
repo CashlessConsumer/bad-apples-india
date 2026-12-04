@@ -72,3 +72,5 @@ Long-form case dossiers built from primary documents live on zo.space under `/ba
 
 Route source lives in the Space, not this repo. Page numbers cited on the site are printed page numbers; archive.org links use BookReader index `page/n<page-1>`.
 The document archive sits at `https://cashlessconsumer.zo.space/bad-apples/ramkumar/archive`: every original document — 25 documents inside the bundle (each linked to its first page), 7 Madras HC orders held outside it (Indian Kanoon link, archived full text, sha256 prefix), 6 press accounts, and the 11 documents still not held with the route to each.
+
+The pilot evidence graph sits at `/bad-apples/ramkumar/graph`: 60 entities and 88 sourced links (persons, institutions, documents, court orders, events), every link carrying its page and tier, with filters and the same record as a table. Sources: `data/graph/ramkumar-nodes.tsv` + `ramkumar-edges.tsv`, rebuilt by `scripts/graph-build.py` into `data/graph/ramkumar-graph.json` and uploaded as the site asset `/data/ramkumar-graph.json` (re-upload after every rebuild).

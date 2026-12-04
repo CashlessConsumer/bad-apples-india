@@ -1,0 +1,61 @@
+id	kind	label	role	pages	note
+p-ramkumar	person	P. Ramkumar	Remand prisoner 00400, Central Prison-II, Puzhal	pp.48, 112	24, son of Paramasivan. Questioned in the Swathi murder case; died in custody on 18.9.2016.
+p-paramasivan	person	Paramasivan	Father and complainant	pp.124, 125	Petitioner in W.P. 32885/2016, W.P. 14624/2026 and four other proceedings; NHRC complainant.
+p-swathi	person	Swathi	The murdered woman, 24.6.2016	p.1	Killed at the Nungambakkam railway station counter; the case Ramkumar was questioned in.
+p-objector	person	Objector (name withheld)	Petitioner in the 13.7.2016 objection	p.29	Private complainant from Sivagiri taluk. Named in the scan; the dossier withholds the name (SITE.md).
+p-jayaraman	person	Jayaraman	Jailor, Central Prison-II	p.112	Lodged the non-natural-death report at 21:05 on 18.9.2016. Reason-for-delay line left blank.
+p-pechimuthu	person	Pechimuthu	Grade-I warder, Dispensary Block	pp.113, 131, 133	The only person who used force. Says he struck the wire with his lathi; Ramkumar fell at once.
+p-sasikumar	person	Sasikumar	Grade-I, Dispensary Block	p.133	Restored the current after the event. Corroborated by the electrician Mohan.
+p-naveenkumar	person	Dr. Naveenkumar	Prison medical officer	p.130	Gave first aid at the scene. What it consisted of is not recorded.
+p-ilangovan	person	Ilangovan	Co-prisoner, Dispensary Block	p.131	Fullest account in the file: board pulled free, wire snapped, wire looped round the right hand and bitten.
+p-thulasidas	person	Thulasidas	Co-prisoner, Dispensary Block	p.132	Heard a sound like a firecracker; saw the board held against the left chest; saw the lathi strike.
+p-khader	person	Dr. Sayed Abdul Khader	Casualty medical officer, Government Royapettah Hospital	pp.122, 423, 424	Certified electric shock on 18.9.2016, affirmed it on oath on 15.4.2021, withdrew it on oath on 28.9.2021.
+p-selvakumar	person	Dr. S. Selvakumar	Professor of Forensic Medicine; led the postmortem panel	p.128	Reported as finding electrocution with Joule injuries that could not be self-inflicted.
+p-vinod	person	Dr. K.V. Vinod	Postmortem panel	pp.122, 128	Signed the death report PM 1201/16 of 1.10.2016.
+p-gupta	person	Dr. Sudhir Kumar Gupta	AIIMS New Delhi; court-appointed observer	pp.128, 129	His 5.1.2017 memorandum is described in the SHRC order as reporting asphyxia. Not in the scan.
+p-andal	person	Dr. Andal Palani (CW5)	Professor of Pathology, Kilpauk Medical College	p.423	Told the SHRC on 18.8.2021 the organs showed no tissue evidence of electric-shock death.
+p-gopinathan	person	S. Gopinathan	XIV Metropolitan Magistrate, Egmore	o-crlop23122	Passed the 28.7.2016 order in M.P. 2083/2016 setting seven custody safeguards; set aside on 11.8.2016.
+p-tamilselvi	person	S. Tamilselvi	Judicial Magistrate II, Thiruvallur	pp.48, 124	Recorded the 15.7.2016 answers and held the inquest that reported on 30.1.2017.
+p-sivagnanam	person	T.S. Sivagnanam J	Madras High Court	o-wp32885	Stopped the postmortem on 19.9.2016 and constituted a videographed panel.
+p-prakash	person	P.N. Prakash J	Madras High Court	o-crlop23122	Allowed Ramkumar's own petition and set aside the magistrate's seven directions.
+p-kalaiyarasan	person	P. Kalaiyarasan J	Madras High Court, Division Bench	o-wa1181	Appeal order of 22.9.2016 adding an AIIMS doctor to the postmortem panel.
+p-sundar	person	S.S. Sundar J	Madras High Court	o-wp25470	Quashed the SHRC summons on 5.2.2024 for want of jurisdiction, expressly without deciding merits.
+p-anbalagan	person	R. Anbalagan	Registrar (Judicial), Madras High Court	o-wp25470	Petitioner against the SHRC's 14.9.2020 summons to the High Court.
+i-egmore-rly	institution	Egmore Railway Police Station	Policing the Nungambakkam station	p.406	Registered Cr. No. 170/2016 for Swathi's murder.
+i-m3	institution	M-3 Puzhal Police Station	Station that registered the custodial-death case	p.112	Cr. No. 1064/2016, registered at 21:05 on 18.9.2016.
+i-puzhal	institution	Central Prison-II, Puzhal	Where Ramkumar died	p.112	Dispensary Block. Judicial custody from mid-August 2016.
+i-royapettah	institution	Government Royapettah Hospital	Casualty and mortuary	p.122	Where the death was certified and the postmortem conducted.
+i-kmc	institution	Kilpauk Medical College	Forensic Medicine department	p.35	Home department of the panel's senior members; the panel met at Royapettah.
+i-aiims	institution	AIIMS, New Delhi	Court-appointed observer institution	o-wa1181	Added to the panel by the Division Bench on 22.9.2016.
+i-cfsl	institution	CFSL, Hyderabad	Central forensic laboratory	p.406	Addressee of the FSL requisition for blood and hair.
+i-nhrc	institution	National Human Rights Commission	Statutory commission	o-wp14624	Complaint received 27.12.2016; closed 4.5.2020.
+i-shrc	institution	Tamil Nadu State Human Rights Commission	Statutory commission	o-wp25470	Cases 6977, 7666 and 7839 of 2016; common order 31.10.2022; summons quashed 5.2.2024.
+i-cmm	institution	Chief Metropolitan Magistrate, Egmore	Remand and magistrate court	p.32	Where the 13.7.2016 objection and the production records belong.
+i-mhc	institution	Madras High Court	Constitutional court	o-wp32885	Six orders on this file between 11.8.2016 and 17.4.2026.
+d-murderfir	document	Cr. No. 170/2016 (murder case)	FIR, Egmore Railway Police Station	p.406	The Swathi murder investigation; Ramkumar questioned as a suspect, never chargesheeted.
+d-fir1064	document	Cr. No. 1064/2016	Non-natural-death report, M-3 Puzhal PS	p.112	Filed 21:05 on 18.9.2016, four and a half hours after the incident; delay reason blank.
+d-arrestmemo	document	Arrest memo No. 1099749	s.50 CrPC memo	p.31	Records arrest on 2.7.2016 at 14.30.
+d-s62	document	s.62 arrest report, Form 105	Arrest report	p.33	Records custody from 14.00 and production before the magistrate at 18.15.
+d-statement2jul	document	Ramkumar's s.161 statement	Police statement, 2.7.2016	pp.415-419	The only account in his own words before the magistrate's questions.
+d-objection	document	Objection petition, 13.7.2016	Private complaint in Cr. No. 629/2016	p.29	Alleges detention without production; the file's first outside challenge.
+d-crlmp2049	document	Crl.M.P. 2049/2016	Production record, 15.7.2016	p.48	Three custodial-safeguard questions; answers written in Ramkumar's own hand; medical column blank.
+d-accident-register	document	Accident Register, 18.9.2016	Hospital casualty register	p.122	As recorded by Sivagnanam J: electric shock. The register itself is not in the scan.
+d-deathreport	document	Death report PM 1201/16	Postmortem death report, 1.10.2016	p.122	Signed by Dr. K.V. Vinod.
+d-inquest	document	Inquest report, 30.1.2017	Inquest by the JM-II, Thiruvallur	p.124	Reports death by electric shock; the family was not examined; co-prisoner accounts quoted in the gist.
+d-fsl	document	FSL requisition	Blood and hair to CFSL Hyderabad	p.406	Sent to test for electric-shock markers - the evidence the histopathologists later said did not exist.
+d-pmcert	document	Postmortem certificate, 1.10.2016	MISSING FROM THE ARCHIVE	pp.122, 128	The panel's own report, including any dissent. Not in the 774-page scan.
+d-gupta-memo	document	AIIMS memorandum, 5.1.2017	MISSING FROM THE ARCHIVE	pp.128, 129	Received by the magistrate; characterised as finding asphyxia. The alleged dissent.
+d-shrc-order	document	SHRC common order, 31.10.2022	MISSING FROM THE ARCHIVE	o-wp25470	Decided cases 6977, 7666 and 7839 of 2016. Text not held; quoted only at second hand.
+d-nhrc-closure	document	NHRC closure, 4.5.2020	MISSING FROM THE ARCHIVE	o-wp14624	Closed the complaint of 27.12.2016. Reasons not held.
+o-crlop23122	order	Crl.O.P. 23122/2016, 11.8.2016	P.N. Prakash J	archived	Sets aside the magistrate's seven custody directions; records Ramkumar already in Puzhal.
+o-wp32885	order	W.P. 32885/2016, 19.9.2016	T.S. Sivagnanam J	archived	Stops the postmortem, orders videography, constitutes the panel, records the Accident Register entry.
+o-wa1181	order	W.A. 1181/2016, 22.9.2016	Division Bench	archived	Appeal against the 19.9.2016 order; adds an AIIMS doctor to the panel.
+o-crlop22747	order	Crl.O.P. 22747/2016, 7.10.2016	Madras High Court	archived	The father seeks the postmortem report, videograph and photographs; withdraws.
+o-wp30372	order	W.P. 30372/2019, 25.10.2019	T. Raja J	archived	Challenge to the CBFC certificate for a film on the case; dismissed.
+o-wp25470	order	W.P. 25470/2021, 5.2.2024	S.S. Sundar J	archived	Quashes the SHRC summons on jurisdiction; records the three case numbers and the NHRC closure.
+o-wp14624	order	W.P. 14624/2026, 17.4.2026	Division Bench	archived	Dismisses the father's challenge to the NHRC closure, relying on a unanimous postmortem opinion.
+e-killing	event	Killing of Swathi, 24.6.2016	Nungambakkam railway station	p.1	The crime that put Ramkumar under police questioning six weeks before his death.
+e-arrest	event	Arrest, 2.7.2016	Tirunelveli	p.33	After a suicide attempt in Tenkasi the previous night; hospital treatment; arrest at 14:00.
+e-production	event	Production before the magistrate, 15.7.2016	JM-II, Thiruvallur	p.48	The custodial-safeguard moment: three questions, answers in his hand, medical column empty.
+e-18sep	event	The switchboard event and death, 18.9.2016	Dispensary Block, Central Prison-II	p.112	Roughly 16:30 to 17:45. Death certified at Royapettah; report filed at 21:05.
+e-pm	event	Postmortem, 1.10.2016	Government Royapettah Hospital	p.122	Conducted thirteen days after death, on a court-ordered panel, videographed.

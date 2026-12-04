@@ -1,0 +1,89 @@
+s	t	rel	label	date	src	tier	status
+p-swathi	e-killing	killed_in	Killed at the Nungambakkam counter	2016-06-24	p.1	2	recorded
+d-murderfir	i-egmore-rly	registered_at	Cr. No. 170/2016 under the railway police	2016-06-24	p.406	2	recorded
+i-egmore-rly	e-killing	investigated	The murder investigation Ramkumar was questioned in	2016-06-24	p.406	2	recorded
+p-ramkumar	i-egmore-rly	questioned_by	Questioned as a suspect; never chargesheeted	2016-07	p.124	2	recorded
+p-ramkumar	e-arrest	arrested_in	Cut his throat as a Tenkasi team closed in; arrested at the hospital	2016-07-02	p.124	2	recorded
+d-arrestmemo	p-ramkumar	records_arrest	Memo No. 1099749: arrest at 14.30	2016-07-02	p.31	2	recorded
+d-s62	p-ramkumar	records_custody	Form 105: custody from 14.00; production at 18.15	2016-07-02	p.33	2	recorded
+d-arrestmemo	d-s62	contradicts	Arrest 14.30 in the memo, custody from 14.00 in the report	2016-07-02	pp.31, 33	2	contradicted
+p-ramkumar	d-statement2jul	authored	s.161 statement recorded the day of arrest	2016-07-02	pp.415-419	2	recorded
+p-ramkumar	i-royapettah	treated_at	Hospital custody from arrest until mid-August	2016-07	p.122	2	recorded
+i-royapettah	i-puzhal	transferred_to	Moved into prison custody by mid-August	2016-08	p.112	2	recorded
+o-crlop23122	i-puzhal	records_custody	Order records him confined at Central Prison-II	2016-08-11	order	1	adjudicated
+p-ramkumar	i-puzhal	detained_at	Remand prisoner 00400, Dispensary Block	2016-08	p.112	2	recorded
+p-ramkumar	e-production	produced_at	Produced before the Judicial Magistrate II, Thiruvallur	2016-07-15	p.48	2	recorded
+p-tamilselvi	e-production	presided	The magistrate who took the three answers	2016-07-15	p.48	2	recorded
+d-crlmp2049	e-production	records	Three custodial-safeguard questions, answers in his own hand	2016-07-15	p.48	2	recorded
+d-crlmp2049	p-ramkumar	records_answers	Food, medical treatment, and who had met him	2016-07-15	p.48	2	recorded
+p-objector	d-objection	authored	Private complaint in Cr. No. 629/2016	2016-07-13	p.29	2	recorded
+d-objection	i-cmm	registered_at	Filed before the Chief Metropolitan Magistrate, Egmore	2016-07-13	p.29	2	recorded
+d-objection	d-crlmp2049	contradicts	Asserts detention without production; the 15.7 production record exists	2016-07-13	pp.29, 48	2	contradicted
+d-crlmp2049	d-s62	omits	No medical-examination entry made before production	2016-07-15	pp.33, 48	2	recorded
+p-gopinathan	o-crlop23122	orders	His 28.7.2016 seven custody directions set aside on 11.8.2016	2016-07-28	order	1	adjudicated
+p-ramkumar	o-crlop23122	petitioner	His own petition against the magistrate's directions	2016-07-28	order	1	adjudicated
+p-prakash	o-crlop23122	judge	Allowed the petition; set aside directions 1 to 7	2016-08-11	order	1	adjudicated
+o-crlop23122	d-crlmp2049	concerns	The custody-safeguard sequence of 2.7 to 15.7.2016	2016-08-11	order	1	adjudicated
+p-paramasivan	o-wp32885	petitioner	Moved to stop the State's autopsy	2016-09-19	order	1	adjudicated
+p-sivagnanam	o-wp32885	judge	Single judge; stopped the postmortem and ordered a panel	2016-09-19	order	1	adjudicated
+o-wp32885	e-pm	orders	Postmortem to be videographed and conducted by a named panel	2016-09-19	order	1	adjudicated
+o-wp32885	d-accident-register	relies_on	Records that the 18.9.2016 Accident Register says electric shock	2016-09-19	order	1	adjudicated
+d-accident-register	i-royapettah	registered_at	Casualty entry on the day of death	2016-09-18	p.122	2	recorded
+o-wp32885	p-selvakumar	names	Names the senior member of the panel	2016-09-19	order	1	adjudicated
+p-selvakumar	i-kmc	employed_by	Professor of Forensic Medicine	2016-09-19	order	1	recorded
+p-kalaiyarasan	o-wa1181	judge	Division Bench appeal order	2016-09-22	order	1	adjudicated
+o-wa1181	o-wp32885	modifies	Appeal against the 19.9.2016 order	2016-09-22	order	1	adjudicated
+o-wa1181	i-aiims	adds_party	Adds one AIIMS doctor to the four Government surgeons	2016-09-22	order	1	adjudicated
+p-gupta	e-pm	observed	Court-appointed observer at the postmortem	2016-10-01	p.128	2	recorded
+p-selvakumar	e-pm	conducted	Led the postmortem panel	2016-10-01	p.128	2	recorded
+p-vinod	e-pm	conducted	Signed the death report	2016-10-01	p.122	2	recorded
+d-deathreport	p-vinod	authored	Death report PM 1201/16	2016-10-01	p.122	2	recorded
+e-pm	i-royapettah	held_at	Conducted at the Government Royapettah Hospital	2016-10-01	p.122	2	recorded
+d-pmcert	e-pm	records	The panel's certificate of 1.10.2016	2016-10-01	p.122	2	missing
+d-gupta-memo	p-gupta	authored	Memorandum of the AIIMS observer	2017-01-05	p.129	2	missing
+p-tamilselvi	d-gupta-memo	received	Received by the magistrate	2017-01-05	p.129	2	recorded
+d-gupta-memo	d-pmcert	contradicts	Described as finding asphyxia against the panel's electrocution	2017-01-05	p.129	3	alleged
+p-paramasivan	o-crlop22747	petitioner	Sought the postmortem report, videograph and photographs	2016-10-07	order	1	adjudicated
+o-crlop22747	p-paramasivan	withdrawn	Petition withdrawn without reasons on the record	2016-10-07	order	1	adjudicated
+o-crlop22747	d-pmcert	sought	The documents asked for and not produced	2016-10-07	order	1	adjudicated
+p-khader	e-18sep	certified	Certified death by electric shock	2016-09-18	p.122	2	recorded
+p-khader	i-royapettah	employed_by	Casualty medical officer	2016-09-18	p.122	2	recorded
+p-khader	d-accident-register	authored	The casualty entry for 18.9.2016	2016-09-18	p.122	2	recorded
+p-khader	d-shrc-order	deposed_before	Affirmed electrocution on oath, then withdrew it six months later	2021-04-15	order	1	adjudicated
+d-shrc-order	p-khader	contradicts	A sworn withdrawal against an uncorrected certificate	2021-09-28	order	1	recorded
+p-andal	d-shrc-order	deposed_before	Organs examined on 7.10.2016 showed no electric-shock tissue evidence	2021-08-18	p.423	2	recorded
+p-andal	i-kmc	employed_by	Professor of Pathology	2021-08-18	p.423	2	recorded
+d-shrc-order	d-pmcert	contradicts	Unanimous electrocution relied on in 2026 against the histopathologists' evidence	2021-08-18	order	3	recorded
+p-jayaraman	d-fir1064	authored	Lodged the non-natural-death report at 21:05	2016-09-18	p.112	2	recorded
+p-jayaraman	i-puzhal	employed_by	Jailor, Central Prison-II	2016-09-18	p.112	2	recorded
+p-jayaraman	e-18sep	delayed_report	Four and a half hours after the incident; delay reason left blank	2016-09-18	p.112	2	recorded
+d-fir1064	i-m3	registered_at	Cr. No. 1064/2016, M-3 Puzhal Police Station	2016-09-18	p.112	2	recorded
+d-fir1064	e-18sep	concerns	The case that starts from the prison's own report	2016-09-18	p.112	2	recorded
+p-ramkumar	e-18sep	died_in	Fell unconscious after the switchboard was pulled free	2016-09-18	p.131	2	recorded
+p-pechimuthu	e-18sep	used_force	Struck the wire with his lathi; Ramkumar fell at once	2016-09-18	p.113	2	recorded
+p-pechimuthu	i-puzhal	employed_by	Grade-I warder, Dispensary Block	2016-09-18	p.113	2	recorded
+p-ilangovan	e-18sep	witnessed	Board pulled free, wire snapped, wire bitten, lathi strike	2016-09-18	p.131	2	recorded
+p-thulasidas	e-18sep	witnessed	Sound like a firecracker; board held against the left chest	2016-09-18	p.132	2	recorded
+p-naveenkumar	e-18sep	attended	First aid at the scene, contents unrecorded	2016-09-18	p.130	2	recorded
+p-sasikumar	e-18sep	attended	Restored the current after the event	2016-09-18	p.133	2	recorded
+p-sasikumar	i-puzhal	employed_by	Grade-I, Dispensary Block	2016-09-18	p.133	2	recorded
+d-fsl	i-cfsl	addressed_to	Blood and hair sent for electric-shock markers	2016-09	p.406	2	recorded
+i-m3	d-fsl	requested_by	Requisition issued from the custodial-death case	2016-09	p.406	2	recorded
+d-fsl	d-shrc-order	contradicts	Sent to test the markers the histopathologists later said were absent	2021-08-18	pp.406, 423	3	alleged
+p-tamilselvi	d-inquest	authored	Inquest report	2017-01-30	p.124	2	recorded
+d-inquest	e-18sep	reconstructs	Reports death by electric shock	2017-01-30	p.124	2	recorded
+d-inquest	p-ilangovan	quotes	Co-prisoner accounts quoted in the gist	2017-01-30	p.131	2	recorded
+d-inquest	p-paramasivan	excludes	The family was not examined at the inquest	2017-01-30	p.124	2	recorded
+p-paramasivan	i-nhrc	complained_to	Diary No. 210545/CR/2016, received 27.12.2016	2016-12-21	order	2	recorded
+i-nhrc	d-nhrc-closure	issued	Closed the complaint	2020-05-04	order	2	missing
+p-paramasivan	o-wp14624	petitioner	Challenged the NHRC closure	2026-04-17	order	1	adjudicated
+o-wp14624	d-nhrc-closure	reviews	Dismissed; relies on a unanimous postmortem opinion	2026-04-17	order	1	adjudicated
+o-wp14624	d-pmcert	relies_on	A unanimity asserted without the certificate being produced	2026-04-17	order	3	alleged
+i-shrc	d-shrc-order	issued	Common order in cases 6977, 7666 and 7839 of 2016	2022-10-31	order	2	missing
+p-anbalagan	o-wp25470	petitioner	Registrar (Judicial) against the Commission's summons	2021-11	order	1	adjudicated
+p-sundar	o-wp25470	judge	Quashed the summons on jurisdiction, merits undecided	2024-02-05	order	1	adjudicated
+o-wp25470	d-shrc-order	cites	Records the three case numbers and the NHRC closure	2024-02-05	order	1	adjudicated
+o-wp25470	i-shrc	quashes	The summons of 14.9.2020	2024-02-05	order	1	adjudicated
+p-paramasivan	o-wp30372	petitioner	Against the CBFC certificate for a film on the case	2019-10-25	order	1	adjudicated
+o-wp30372	d-murderfir	cites	Recites Cr. No. 170/2016 and the arrest of 2.7.2016	2019-10-25	order	1	adjudicated
+p-paramasivan	i-mhc	approached	Six proceedings between 2016 and 2026	2026-04-17	orders	1	recorded
